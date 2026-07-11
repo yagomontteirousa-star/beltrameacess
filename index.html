@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beltrame Acessórios — MDF, Ferragens e Acessórios para Marcenaria em Teixeira de Freitas</title>
+<meta name="description" content="Beltrame Acessórios em Teixeira de Freitas: MDFs, ferragens, perfis de alumínio, tintas e acessórios para marcenaria e movelaria. Loja avaliada com 5,0 estrelas no Google. Fale no WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beltrame Acessórios — Tudo para sua marcenaria em Teixeira de Freitas">
+<meta property="og:description" content="MDFs, ferragens, perfis de alumínio, tintas e acessórios para movelaria. Consulte produtos pelo WhatsApp.">
+<meta property="og:locale" content="pt_BR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Beltrame Acessórios",
+  "description": "Loja de MDFs, ferragens, perfis de alumínio, tintas e acessórios para marcenaria e movelaria em Teixeira de Freitas.",
+  "telephone": "+55 73 99999-5077",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Panhossi, nº 139 — Jardim Liberdade",
+    "addressLocality": "Teixeira de Freitas",
+    "addressRegion": "BA",
+    "postalCode": "45994-336",
+    "addressCountry": "BR"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "bestRating": "5"
+  }
+}
+</script>
+<style>
+/* ============================================================
+   BELTRAME ACESSÓRIOS — DESIGN TOKENS
+   ============================================================ */
+:root{
+  --azul:#0249D9;          /* azul principal da marca */
+  --azul-2:#1348B4;        /* hover / variações */
+  --laranja:#FA8F23;       /* assinatura — usar com moderação */
+  --branco:#FFFFFF;
+  --grafite:#0C1115;
+  --azul-claro:#ABC5F4;    /* bordas / fundos sutis */
+  --azul-bg:#F2F6FE;       /* fundo azul muito suave (derivado do azul-claro) */
+  --ink:#0C1115;
+  --texto:#3D4854;
+  --borda:#E3EBF8;
+  --radius:14px;
+  --radius-sm:10px;
+  --shadow-soft:0 2px 10px rgba(12,17,21,.05);
+  --shadow-hover:0 12px 28px rgba(2,73,217,.13);
+  --container:1160px;
+  --font:'Manrope','Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  font-family:var(--font);
+  color:var(--texto);
+  background:var(--branco);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+a{text-decoration:none;color:var(--azul)}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+.container{max-width:var(--container);margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+h1,h2,h3{color:var(--ink);line-height:1.18;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,4.6vw,3.35rem);font-weight:800}
+h2{font-size:clamp(1.65rem,3.2vw,2.35rem);font-weight:800}
+h3{font-size:1.08rem;font-weight:700}
+.section-head{max-width:640px;margin-bottom:52px}
+.section-head p{margin-top:14px;font-size:1.06rem}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-head.center .layers{margin-left:auto;margin-right:auto}
+
+/* Assinatura da marca: camadas de chapa (MDF em corte) */
+.layers{display:flex;flex-direction:column;gap:3px;width:44px;margin-bottom:18px}
+.layers span{height:3px;border-radius:2px}
+.layers span:nth-child(1){background:var(--azul);width:100%}
+.layers span:nth-child(2){background:var(--azul-claro);width:72%}
+.layers span:nth-child(3){background:var(--laranja);width:46%}
+.layers.invert span:nth-child(1){background:#fff}
+.layers.invert span:nth-child(2){background:rgba(255,255,255,.45)}
+
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--azul);margin-bottom:12px;
+}
+
+/* ---------- Botões ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-weight:700;font-size:.95rem;padding:14px 26px;border-radius:var(--radius-sm);
+  transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease;
+  line-height:1;white-space:nowrap;
+}
+.btn svg{flex:none}
+.btn-primary{background:var(--azul);color:#fff}
+.btn-primary:hover{background:var(--azul-2);transform:translateY(-1px);box-shadow:0 8px 20px rgba(2,73,217,.25)}
+.btn-secondary{background:transparent;color:var(--azul);border:1.5px solid var(--azul)}
+.btn-secondary:hover{background:var(--azul-bg)}
+.btn-white{background:#fff;color:var(--azul)}
+.btn-white:hover{background:var(--azul-bg);transform:translateY(-1px)}
+.btn-outline-white{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-outline-white:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+
+/* ---------- Reveal on scroll ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation:none!important;transition-duration:.01ms!important}
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.header{
+  position:fixed;top:0;left:0;right:0;z-index:100;background:var(--branco);
+  transition:box-shadow .25s ease,border-color .25s ease;
+  border-bottom:1px solid transparent;
+}
+.header.scrolled{box-shadow:0 2px 14px rgba(12,17,21,.07);border-bottom-color:var(--borda)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:74px;gap:24px}
+.logo{display:flex;align-items:center;gap:11px;color:var(--ink)}
+.logo-mark{
+  width:38px;height:38px;border-radius:9px;background:var(--azul);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;flex:none;
+}
+.logo-mark span{height:3px;border-radius:2px;background:#fff}
+.logo-mark span:nth-child(1){width:18px}
+.logo-mark span:nth-child(2){width:13px;background:rgba(255,255,255,.6)}
+.logo-mark span:nth-child(3){width:9px;background:var(--laranja)}
+.logo-text{line-height:1.1}
+.logo-text strong{display:block;font-size:1.02rem;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+.logo-text small{font-size:.68rem;font-weight:600;color:var(--azul);letter-spacing:.06em;text-transform:uppercase}
+.nav{display:flex;align-items:center;gap:24px}
+.nav a{color:var(--ink);font-weight:600;font-size:.92rem;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--azul);transition:width .22s ease;border-radius:2px}
+.nav a:hover{color:var(--azul)}
+.nav a:hover::after{width:100%}
+.header-cta{display:flex;align-items:center;gap:14px}
+.header .btn{padding:11px 20px;font-size:.88rem}
+.hamburger{display:none;width:46px;height:46px;border-radius:10px;align-items:center;justify-content:center}
+.hamburger:hover{background:var(--azul-bg)}
+.hamburger span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+.hamburger span+span{margin-top:5px}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{
+  display:none;position:fixed;top:74px;left:0;right:0;z-index:99;background:#fff;
+  border-bottom:1px solid var(--borda);box-shadow:0 16px 30px rgba(12,17,21,.08);
+  padding:14px 24px 24px;flex-direction:column;gap:2px;
+}
+.mobile-nav.open{display:flex}
+.mobile-nav a{color:var(--ink);font-weight:600;font-size:1.02rem;padding:14px 10px;border-radius:10px}
+.mobile-nav a:hover{background:var(--azul-bg);color:var(--azul)}
+.mobile-nav .btn{margin-top:14px;justify-content:center}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{padding:158px 0 96px;background:var(--grafite);position:relative;overflow:hidden;color:#fff}
+.hero-carousel{position:absolute;inset:0;z-index:0;background:var(--grafite)}
+.hero-slide{
+  position:absolute;inset:0;opacity:0;background-size:cover;background-position:center;
+  transition:opacity 1s ease,transform 6s ease;transform:scale(1.03);
+}
+.hero-slide.active{opacity:1;transform:scale(1)}
+.hero-slide.visual-produtos{background:
+  linear-gradient(90deg,rgba(8,13,19,.86) 0%,rgba(8,13,19,.70) 42%,rgba(8,13,19,.42) 100%),
+  repeating-linear-gradient(94deg,#E8DCC8 0 7px,#CFBB99 7px 13px,#F5F5F2 13px 24px,#6B5540 24px 31px)}
+.hero-slide.visual-escritorio{background:
+  linear-gradient(90deg,rgba(8,13,19,.88) 0%,rgba(8,13,19,.68) 45%,rgba(8,13,19,.38) 100%),
+  linear-gradient(135deg,#F7F9FC 0 28%,#C8D6E7 28% 44%,#0249D9 44% 58%,#E7ECF4 58% 75%,#FA8F23 75% 100%)}
+.hero-slide.visual-galpao{background:
+  linear-gradient(90deg,rgba(8,13,19,.86) 0%,rgba(8,13,19,.68) 45%,rgba(8,13,19,.36) 100%),
+  repeating-linear-gradient(180deg,#D9DEE4 0 5px,#AAB4C0 5px 10px,#EEF2F6 10px 18px),
+  linear-gradient(135deg,#1B2633,#3D4854)}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(180deg,rgba(12,17,21,.28),rgba(12,17,21,.40));
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;position:relative;z-index:1}
+.hero h1,.hero h2,.hero h3{color:#fff}
+.hero h1{margin:18px 0 20px}
+.hero p.lead{font-size:1.13rem;max-width:480px;color:rgba(255,255,255,.90)}
+.hero .eyebrow{color:var(--azul-claro)}
+.hero .layers span:nth-child(1){background:#fff}
+.hero .layers span:nth-child(2){background:var(--azul-claro)}
+.hero .btn-secondary{color:#fff;border-color:rgba(255,255,255,.70);background:rgba(255,255,255,.08)}
+.hero .btn-secondary:hover{background:rgba(255,255,255,.16)}
+.hero-ctas{display:flex;gap:14px;margin:32px 0 30px;flex-wrap:wrap}
+.trust{display:flex;flex-wrap:wrap;gap:10px 26px}
+.trust li{list-style:none;display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:#fff}
+.trust svg{flex:none}
+
+/* Mosaico de materiais (mostruário) */
+.sample-board{
+  display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:112px;gap:12px;
+  padding:18px;background:#fff;border:1px solid var(--borda);border-radius:20px;
+  box-shadow:0 24px 60px rgba(2,73,217,.10);position:relative;
+}
+.sample-board::before{
+  content:"";position:absolute;inset:auto -14px -14px auto;width:120px;height:120px;
+  border-radius:18px;background:repeating-linear-gradient(45deg,var(--azul-claro) 0 2px,transparent 2px 10px);
+  z-index:-1;opacity:.6;
+}
+.tile{border-radius:12px;position:relative;overflow:hidden;border:1px solid rgba(12,17,21,.06)}
+.tile .tag{
+  position:absolute;left:10px;bottom:10px;background:rgba(12,17,21,.72);color:#fff;
+  font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  padding:4px 9px;border-radius:6px;backdrop-filter:blur(2px);
+}
+.tile-mdf-claro{grid-row:span 2;background:
+  repeating-linear-gradient(93deg,#E8DCC8 0 3px,#EFE6D6 3px 7px,#E3D5BE 7px 12px,#EDE3D2 12px 18px)}
+.tile-mdf-escuro{background:
+  repeating-linear-gradient(91deg,#5A4634 0 4px,#6B5540 4px 9px,#523F2E 9px 13px,#65503C 13px 19px)}
+.tile-aluminio{background:
+  repeating-linear-gradient(180deg,#D9DEE4 0 1px,#C4CBD3 1px 3px,#E4E8EC 3px 5px,#CDD3DA 5px 8px)}
+.tile-tintas{background:#fff;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.tile-tintas i{display:block}
+.tile-tintas i:nth-child(1){background:var(--azul)}
+.tile-tintas i:nth-child(2){background:var(--laranja)}
+.tile-tintas i:nth-child(3){background:var(--grafite)}
+.tile-tintas i:nth-child(4){background:var(--azul-claro)}
+.tile-ferragem{grid-column:span 2;background:linear-gradient(135deg,#141A21,#232D38);display:flex;align-items:center;justify-content:center}
+.tile-ferragem svg{opacity:.92}
+.tile-mdf-branco{background:
+  repeating-linear-gradient(90deg,#F5F5F2 0 5px,#EDEDE9 5px 8px,#F7F7F4 8px 14px)}
+</style>
+<style>
+/* ============================================================
+   CATEGORIAS
+   ============================================================ */
+.categorias{background:#fff}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cat-card{
+  background:#fff;border:1px solid var(--borda);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-soft);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.cat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--azul-claro)}
+.cat-visual{height:150px;position:relative}
+.cat-visual .icon-chip{
+  position:absolute;left:18px;bottom:-22px;width:52px;height:52px;border-radius:13px;
+  background:#fff;border:1px solid var(--borda);display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 16px rgba(12,17,21,.10);
+}
+.cat-body{padding:36px 22px 22px;display:flex;flex-direction:column;flex:1}
+.cat-body p{font-size:.93rem;margin:8px 0 18px;flex:1}
+.cat-link{
+  display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:.9rem;color:var(--azul);
+  margin-top:auto;transition:gap .2s ease,color .2s ease;
+}
+.cat-card:hover .cat-link{gap:11px;color:var(--azul-2)}
+
+/* visuais de material por categoria */
+.v-mdf{background:repeating-linear-gradient(92deg,#D8C6A8 0 4px,#E5D6BC 4px 9px,#CFBB99 9px 14px,#E0CFB3 14px 21px)}
+.v-ferragens{background:linear-gradient(135deg,#151B23,#28323E)}
+.v-aluminio{background:repeating-linear-gradient(180deg,#DCE1E7 0 2px,#C6CDD5 2px 4px,#E7EAEE 4px 7px,#CFD5DC 7px 10px)}
+.v-tintas{background:linear-gradient(115deg,var(--azul) 0 34%,var(--azul-claro) 34% 58%,var(--laranja) 58% 76%,var(--grafite) 76%)}
+.v-acessorios{background:linear-gradient(135deg,var(--azul-bg),#DCE8FB)}
+.v-mdf-branco{background:repeating-linear-gradient(90deg,#F5F5F2 0 5px,#EDEDE9 5px 8px,#F7F7F4 8px 14px)}
+.v-ferragens::after,.v-acessorios::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px);
+}
+
+/* ============================================================
+   VITRINE DE PRODUTOS
+   ============================================================ */
+.vitrine{background:var(--azul-bg)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:44px}
+.filter-btn{
+  padding:9px 20px;border-radius:999px;font-weight:600;font-size:.88rem;color:var(--ink);
+  background:#fff;border:1px solid var(--borda);transition:all .2s ease;
+}
+.filter-btn:hover{border-color:var(--azul);color:var(--azul)}
+.filter-btn.active{background:var(--azul);color:#fff;border-color:var(--azul)}
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.prod-card{
+  background:#fff;border:1px solid var(--borda);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-soft);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.prod-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--azul-claro)}
+.prod-visual{height:132px;position:relative;display:flex;align-items:center;justify-content:center}
+.prod-visual svg{opacity:.95}
+.badge{
+  position:absolute;top:12px;left:12px;font-size:.66rem;font-weight:800;letter-spacing:.07em;
+  text-transform:uppercase;padding:5px 10px;border-radius:6px;color:#fff;background:var(--laranja);
+}
+.badge.azul{background:var(--azul)}
+.prod-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.prod-cat{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--azul);margin-bottom:5px}
+.prod-body h3{font-size:1rem}
+.prod-body p{font-size:.85rem;margin:7px 0 12px;flex:1}
+.prod-price{font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:13px}
+.prod-price.consultar{color:var(--azul-2);font-weight:600}
+.prod-card .btn{width:100%;padding:12px 14px;font-size:.86rem}
+.prod-empty{grid-column:1/-1;text-align:center;padding:40px 0;color:var(--texto);font-weight:600}
+
+/* ============================================================
+   VENDEDORES POR REGIÃO
+   ============================================================ */
+.vendedores{background:#fff}
+.seller-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.seller-card{
+  background:#fff;border:1px solid var(--borda);border-radius:var(--radius);
+  padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:var(--shadow-soft);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.seller-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--azul-claro)}
+.seller-top{display:flex;align-items:flex-start;gap:14px}
+.seller-pin{
+  width:44px;height:44px;border-radius:12px;background:var(--azul-bg);color:var(--azul);
+  display:flex;align-items:center;justify-content:center;flex:none;
+}
+.seller-card h3{font-size:1.02rem;margin-bottom:4px}
+.seller-card p{font-size:.9rem;margin:0;color:var(--texto)}
+.seller-area{font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--laranja)}
+.seller-card .btn{width:100%;min-height:46px}
+.seller-temp{display:block;font-size:.76rem;line-height:1.4;color:#687382}
+.seller-note{
+  margin:24px auto 0;max-width:680px;text-align:center;font-size:.92rem;color:var(--texto);
+}
+
+/* ============================================================
+   PROFISSIONAIS
+   ============================================================ */
+.profissionais{background:linear-gradient(140deg,var(--azul) 0%,var(--azul-2) 100%);color:#fff;position:relative;overflow:hidden}
+.profissionais::before{
+  content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;
+  border:60px solid rgba(255,255,255,.05);
+}
+.prof-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;position:relative}
+.profissionais h2{color:#fff}
+.profissionais p.lead{color:rgba(255,255,255,.88);font-size:1.08rem;margin:16px 0 28px}
+.prof-list{list-style:none;display:flex;flex-direction:column;gap:14px;margin-bottom:34px}
+.prof-list li{display:flex;align-items:flex-start;gap:12px;font-weight:600;font-size:.98rem}
+.prof-list svg{flex:none;margin-top:3px}
+.prof-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;
+  padding:34px;backdrop-filter:blur(4px);
+}
+.prof-card h3{color:#fff;font-size:1.15rem;margin-bottom:8px}
+.prof-card p{color:rgba(255,255,255,.85);font-size:.94rem;margin-bottom:22px}
+.prof-tags{display:flex;flex-wrap:wrap;gap:9px}
+.prof-tags span{
+  font-size:.8rem;font-weight:600;padding:7px 14px;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;
+}
+.prof-tags span.hl{background:var(--laranja);border-color:var(--laranja);color:#161005;font-weight:700}
+
+/* ============================================================
+   DIFERENCIAIS
+   ============================================================ */
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.dif-card{
+  padding:30px 24px;border:1px solid var(--borda);border-radius:var(--radius);background:#fff;
+  box-shadow:var(--shadow-soft);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.dif-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--azul-claro)}
+.dif-icon{
+  width:52px;height:52px;border-radius:13px;background:var(--azul-bg);
+  display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+}
+.dif-card h3{font-size:1.02rem;margin-bottom:8px}
+.dif-card p{font-size:.9rem}
+
+/* ============================================================
+   AVALIAÇÕES
+   ============================================================ */
+.avaliacoes{background:var(--azul-bg)}
+.rating-hero{display:flex;align-items:center;justify-content:center;gap:14px;margin:-30px 0 44px;flex-wrap:wrap}
+.rating-hero .score{font-size:2.2rem;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.stars{display:flex;gap:3px}
+.rating-hero small{font-size:.92rem;font-weight:600;color:var(--texto)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:44px}
+.rev-card{
+  background:#fff;border:1px solid var(--borda);border-radius:var(--radius);padding:28px;
+  box-shadow:var(--shadow-soft);display:flex;flex-direction:column;gap:16px;
+}
+.rev-card blockquote{font-size:.97rem;color:var(--ink);font-weight:500;flex:1}
+.rev-author{display:flex;align-items:center;gap:12px}
+.rev-avatar{
+  width:42px;height:42px;border-radius:50%;background:var(--azul);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;flex:none;
+}
+.rev-author strong{display:block;font-size:.9rem;color:var(--ink)}
+.rev-author small{font-size:.76rem;color:var(--texto)}
+.rev-cta{text-align:center}
+
+/* ============================================================
+   SOBRE
+   ============================================================ */
+.sobre-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.sobre p{font-size:1.05rem;margin-top:16px}
+.sobre-visual{position:relative}
+.sobre-panel{
+  border-radius:20px;overflow:hidden;border:1px solid var(--borda);box-shadow:0 20px 50px rgba(2,73,217,.10);
+  display:grid;grid-template-columns:1fr 1fr;
+}
+.sobre-panel div{height:150px}
+.sobre-chip{
+  position:absolute;left:-18px;bottom:-18px;background:#fff;border:1px solid var(--borda);
+  border-radius:14px;padding:16px 20px;box-shadow:0 10px 26px rgba(12,17,21,.12);
+  display:flex;align-items:center;gap:12px;
+}
+.sobre-chip strong{display:block;font-size:1rem;color:var(--ink);line-height:1.2}
+.sobre-chip small{font-size:.76rem;color:var(--texto)}
+
+/* ============================================================
+   LOCALIZAÇÃO
+   ============================================================ */
+.local{background:#fff}
+.local-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:stretch}
+.local-info{
+  background:var(--azul-bg);border:1px solid var(--borda);border-radius:var(--radius);
+  padding:38px;display:flex;flex-direction:column;
+}
+.local-info h3{font-size:1.2rem;margin-bottom:18px}
+.local-line{display:flex;gap:13px;align-items:flex-start;margin-bottom:16px;font-size:.96rem}
+.local-line svg{flex:none;margin-top:3px}
+.local-line strong{color:var(--ink)}
+.local-btns{display:flex;gap:12px;margin-top:auto;padding-top:20px;flex-wrap:wrap}
+.map-wrap{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--borda);
+  min-height:340px;box-shadow:var(--shadow-soft);
+}
+.map-wrap iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+/* ============================================================
+   CTA FINAL
+   ============================================================ */
+.cta-final{
+  background:linear-gradient(135deg,var(--azul) 0%,var(--azul-2) 100%);
+  color:#fff;text-align:center;position:relative;overflow:hidden;
+}
+.cta-final::after{
+  content:"";position:absolute;left:0;right:0;top:0;height:4px;
+  background:linear-gradient(90deg,var(--laranja) 0 120px,transparent 120px);
+}
+.cta-final h2{color:#fff;max-width:640px;margin:0 auto}
+.cta-final p{color:rgba(255,255,255,.88);max-width:560px;margin:16px auto 34px;font-size:1.08rem}
+.cta-final .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer{background:var(--grafite);color:#B7C0CA;padding:64px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:48px}
+.footer .logo-text strong{color:#fff}
+.footer .logo-text small{color:var(--azul-claro)}
+.footer p{font-size:.9rem;margin-top:16px;max-width:320px}
+.footer h4{color:#fff;font-size:.86rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.footer ul a{color:#B7C0CA;font-size:.92rem;transition:color .2s ease}
+.footer ul a:hover{color:#fff}
+.footer-contact li{display:flex;gap:10px;align-items:flex-start;font-size:.92rem}
+.footer-contact svg{flex:none;margin-top:3px}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.09);padding:22px 0;font-size:.82rem;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.footer-bottom .dot{color:var(--laranja)}
+
+/* ============================================================
+   WHATSAPP FLUTUANTE
+   ============================================================ */
+.wa-float{
+  position:fixed;right:22px;bottom:22px;z-index:90;width:58px;height:58px;border-radius:50%;
+  background:#25D366;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 24px rgba(37,211,102,.4);transition:transform .2s ease,box-shadow .2s ease;
+}
+.wa-float:hover{transform:scale(1.07);box-shadow:0 12px 30px rgba(37,211,102,.5)}
+
+/* ============================================================
+   RESPONSIVO
+   ============================================================ */
+@media (max-width:1024px){
+  .hero-grid,.prof-grid,.sobre-grid{grid-template-columns:1fr;gap:48px}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .prod-grid{grid-template-columns:repeat(3,1fr)}
+  .seller-grid{grid-template-columns:repeat(2,1fr)}
+  .dif-grid{grid-template-columns:repeat(2,1fr)}
+  .local-grid{grid-template-columns:1fr}
+  .sample-board{max-width:520px}
+  .sobre-visual{margin-left:18px}
+}
+@media (max-width:760px){
+  section{padding:64px 0}
+  html{scroll-padding-top:76px}
+  body.menu-open{overflow:hidden}
+  .container{padding:0 18px}
+  .nav,.header-cta .btn-primary{display:none}
+  .header-inner{height:70px;gap:14px}
+  .logo-mark{width:36px;height:36px}
+  .logo-text strong{font-size:.98rem}
+  .logo-text small{font-size:.62rem}
+  .hamburger{display:flex;flex-direction:column}
+  .mobile-nav{
+    top:70px;max-height:calc(100dvh - 70px);overflow-y:auto;
+    padding:10px 18px calc(20px + env(safe-area-inset-bottom));
+  }
+  .mobile-nav a{min-height:46px;display:flex;align-items:center}
+  .mobile-nav .btn{min-height:48px;width:100%;margin-top:10px}
+  .hero{padding:120px 0 64px}
+  .hero::after{background:linear-gradient(180deg,rgba(12,17,21,.46),rgba(12,17,21,.58))}
+  .hero h1{font-size:clamp(2rem,10vw,2.65rem)}
+  .hero p.lead{font-size:1rem}
+  .hero-ctas{display:grid;grid-template-columns:1fr;gap:12px;margin:28px 0 24px}
+  .hero-ctas .btn{width:100%;min-height:50px;justify-content:center;white-space:normal;text-align:center;line-height:1.2}
+  .trust{gap:10px}
+  .trust li{width:100%;align-items:flex-start}
+  .rev-grid{grid-template-columns:1fr}
+  .prod-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .prod-visual{height:110px}
+  .filters{
+    flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-18px;
+    padding:0 18px 8px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;
+  }
+  .filter-btn{flex:0 0 auto;scroll-snap-align:start;min-height:42px}
+  .cat-grid{grid-template-columns:1fr}
+  .seller-grid{grid-template-columns:1fr}
+  .seller-card{padding:20px}
+  .dif-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:36px}
+  .sample-board{width:100%;max-width:520px;margin:0 auto;grid-auto-rows:92px;gap:9px;padding:12px}
+  .sobre-visual{margin-left:0}
+  .sobre-panel{border-radius:16px}
+  .sobre-panel div{height:118px}
+  .sobre-chip{position:static;margin-top:14px;box-shadow:var(--shadow-soft)}
+  .footer-bottom{justify-content:center;text-align:center}
+  .local-info{padding:28px 22px}
+  .local-btns .btn{flex:1;justify-content:center}
+  .map-wrap,.map-wrap iframe{min-height:300px}
+  .cta-final .btns .btn{width:100%;max-width:340px;justify-content:center}
+  .wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:54px;height:54px}
+}
+@media (max-width:430px){
+  .prod-grid{grid-template-columns:1fr}
+  .btn{width:100%;white-space:normal;text-align:center;line-height:1.2}
+  .prod-card .btn,.local-btns .btn{min-height:48px}
+  .local-btns{display:grid;grid-template-columns:1fr}
+  .footer-contact li{word-break:break-word}
+}
+@media (min-width:761px){
+  .mobile-nav.open{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#inicio" class="logo" aria-label="Beltrame Acessórios — página inicial">
+      <!-- Substitua .logo-mark + .logo-text pelo arquivo da logo oficial quando disponível -->
+      <span class="logo-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="logo-text"><strong>Beltrame</strong><small>Acessórios</small></span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#vendedores">Vendedores</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#localizacao">Localização</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary" data-wa="geral" href="#" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.4Z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Menu móvel">
+  <a href="#inicio">Início</a>
+  <a href="#produtos">Produtos</a>
+  <a href="#vendedores">Vendedores</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#avaliacoes">Avaliações</a>
+  <a href="#localizacao">Localização</a>
+  <a href="#contato">Contato</a>
+  <a class="btn btn-primary" data-wa="geral" href="#" rel="noopener">Falar no WhatsApp</a>
+</nav>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <div class="hero-carousel" id="heroCarousel" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div>
+      <div class="layers" aria-hidden="true"><span></span><span></span><span></span></div>
+      <span class="eyebrow">Marcenaria · Movelaria · Móveis planejados</span>
+      <h1>Tudo para sua marcenaria em um só lugar.</h1>
+      <p class="lead">MDFs, ferragens, perfis de alumínio, tintas e acessórios para transformar seus projetos em realidade.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" data-wa="geral" href="#" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.4Z"/></svg>
+          Falar no WhatsApp
+        </a>
+        <a class="btn btn-secondary" href="#produtos">Conhecer nossos produtos</a>
+      </div>
+      <ul class="trust">
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#FA8F23" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+          5,0 ★ no Google
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0249D9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7H4v13h16V7z"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+          Grande variedade de produtos
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0249D9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Atendimento em Teixeira de Freitas
+        </li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <div class="sample-board" role="img" aria-label="Mostruário de materiais: padrões de MDF, alumínio, ferragens e cores de tintas">
+        <div class="tile tile-mdf-claro"><span class="tag">MDF</span></div>
+        <div class="tile tile-mdf-escuro"><span class="tag">Padrões</span></div>
+        <div class="tile tile-aluminio"><span class="tag">Alumínio</span></div>
+        <div class="tile tile-ferragem">
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#ABC5F4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span class="tag">Ferragens</span>
+        </div>
+        <div class="tile tile-tintas"><i></i><i></i><i></i><i></i><span class="tag">Tintas</span></div>
+        <div class="tile tile-mdf-branco"><span class="tag">Branco TX</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATEGORIAS ================= -->
+<section class="categorias" id="categorias">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="layers" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2>O maior mix para seus projetos</h2>
+      <p>Materiais, acessórios e soluções para quem trabalha com marcenaria e móveis.</p>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- ================= VITRINE ================= -->
+<section class="vitrine" id="produtos">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="layers" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2>Encontre o que precisa para o seu próximo projeto</h2>
+      <p>Conheça algumas das soluções disponíveis na Beltrame e consulte nossa equipe.</p>
+    </div>
+    <div class="filters" id="filters" role="tablist" aria-label="Filtrar produtos por categoria"></div>
+    <div class="prod-grid" id="prodGrid" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ================= PROFISSIONAIS ================= -->
+<section class="profissionais" id="profissionais">
+  <div class="container prof-grid">
+    <div class="reveal">
+      <div class="layers invert" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2>Parceiro de quem transforma projetos em realidade.</h2>
+      <p class="lead">Na Beltrame Acessórios você encontra variedade de materiais, ferragens e acessórios para facilitar o seu trabalho e atender diferentes tipos de projeto.</p>
+      <ul class="prof-list">
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#FA8F23" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Grande variedade em um só lugar</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#FA8F23" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Produtos para diferentes tipos de projeto</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#FA8F23" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Atendimento especializado</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#FA8F23" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Facilidade para consultar disponibilidade</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#FA8F23" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Loja física em Teixeira de Freitas</li>
+      </ul>
+      <a class="btn btn-white" data-wa="equipe" href="#" rel="noopener">Falar com nossa equipe</a>
+    </div>
+    <div class="reveal">
+      <div class="prof-card">
+        <h3>Atendemos todo tipo de profissional</h3>
+        <p>Do marceneiro independente às empresas de móveis planejados, com apoio para consultar materiais e opções para cada projeto.</p>
+        <div class="prof-tags">
+          <span>Marceneiros</span>
+          <span>Móveis planejados</span>
+          <span>Arquitetos</span>
+          <span>Designers de interiores</span>
+          <span>Empresas do setor</span>
+          <span class="hl">Consumidores finais</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIFERENCIAIS ================= -->
+<section class="diferenciais" id="diferenciais">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="layers" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2>Por que comprar na Beltrame</h2>
+    </div>
+    <div class="dif-grid">
+      <article class="dif-card reveal">
+        <div class="dif-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0249D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </div>
+        <h3>Grande variedade</h3>
+        <p>Um amplo mix de produtos para marcenaria e movelaria.</p>
+      </article>
+      <article class="dif-card reveal">
+        <div class="dif-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0249D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9z"/><path d="M9 21V12h6v9"/></svg>
+        </div>
+        <h3>Tudo em um só lugar</h3>
+        <p>MDFs, ferragens, perfis, tintas e acessórios.</p>
+      </article>
+      <article class="dif-card reveal">
+        <div class="dif-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0249D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Atendimento local</h3>
+        <p>Equipe disponível em Teixeira de Freitas para ajudar na sua compra.</p>
+      </article>
+      <article class="dif-card reveal">
+        <div class="dif-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FA8F23" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        </div>
+        <h3>Qualidade reconhecida</h3>
+        <p>Loja avaliada com 5,0 estrelas no Google.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AVALIAÇÕES ================= -->
+<section class="avaliacoes" id="avaliacoes">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="layers" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2>Quem conhece, recomenda.</h2>
+    </div>
+    <div class="rating-hero reveal">
+      <span class="score">5,0</span>
+      <span class="stars" aria-label="Cinco estrelas">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#FA8F23" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#FA8F23" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#FA8F23" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#FA8F23" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#FA8F23" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+      </span>
+      <small>no Google</small>
+    </div>
+    <div class="rev-grid" id="revGrid"></div>
+    <div class="rev-cta reveal">
+      <a class="btn btn-secondary" id="mapsLink" href="#" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Ver a loja no Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOBRE ================= -->
+<section class="sobre" id="sobre">
+  <div class="container sobre-grid">
+    <div class="reveal">
+      <div class="layers" aria-hidden="true"><span></span><span></span><span></span></div>
+      <span class="eyebrow">Sobre a Beltrame</span>
+      <h2>Tudo o que seu projeto precisa, mais perto de você.</h2>
+      <p>A Beltrame Acessórios atende Teixeira de Freitas e região oferecendo uma ampla variedade de produtos para marcenaria, movelaria e projetos de móveis. Nossa proposta é reunir diferentes soluções em um só lugar, facilitando a rotina de profissionais e clientes que buscam variedade, praticidade e um atendimento de confiança.</p>
+    </div>
+    <div class="sobre-visual reveal">
+      <div class="sobre-panel" aria-hidden="true">
+        <div class="v-mdf"></div>
+        <div class="v-aluminio"></div>
+        <div class="v-tintas"></div>
+        <div class="v-ferragens"></div>
+      </div>
+      <div class="sobre-chip">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0249D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span><strong>Teixeira de Freitas — BA</strong><small>Jardim Liberdade</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VENDEDORES ================= -->
+<section class="vendedores" id="vendedores">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="layers" aria-hidden="true"><span></span><span></span><span></span></div>
+      <span class="eyebrow">Atendimento regional</span>
+      <h2>Fale com o vendedor da sua região</h2>
+      <p>Escolha sua cidade para falar direto com o atendimento responsável. Os números individuais podem ser cadastrados depois nos dados editáveis do site.</p>
+    </div>
+    <div class="seller-grid" id="sellerGrid"></div>
+    <p class="seller-note reveal">Enquanto os números dos vendedores não forem cadastrados, os botões usam o WhatsApp geral da Beltrame com a região já preenchida na mensagem.</p>
+  </div>
+</section>
+
+<!-- ================= LOCALIZAÇÃO ================= -->
+<section class="local" id="localizacao">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="layers" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2>Venha nos visitar</h2>
+      <p>Nossa loja física está pronta para receber você e o seu projeto.</p>
+    </div>
+    <div class="local-grid">
+      <div class="local-info reveal">
+        <h3>Beltrame Acessórios — Teixeira de Freitas</h3>
+        <div class="local-line">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0249D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span><strong>Av. Panhossi, nº 139 — Jardim Liberdade</strong><br>Teixeira de Freitas — BA · CEP: 45994-336</span>
+        </div>
+        <div class="local-line">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0249D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.6 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+          <span><strong>+55 73 99999-5077</strong><br>Telefone e WhatsApp</span>
+        </div>
+        <div class="local-btns">
+          <a class="btn btn-primary" id="rotaBtn" href="#" target="_blank" rel="noopener">Ver rota</a>
+          <a class="btn btn-secondary" data-wa="geral" href="#" rel="noopener">Falar no WhatsApp</a>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe
+          title="Mapa da Beltrame Acessórios em Teixeira de Freitas"
+          src="https://www.google.com/maps?q=Av.+Panhossi,+139,+Jardim+Liberdade,+Teixeira+de+Freitas+-+BA,+45994-336&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="cta-final" id="contato">
+  <div class="container reveal">
+    <h2>Procurando materiais para o seu próximo projeto?</h2>
+    <p>Fale com a equipe da Beltrame e consulte produtos, disponibilidade e opções para sua necessidade.</p>
+    <div class="btns">
+      <a class="btn btn-white" data-wa="geral" href="#" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.4Z"/></svg>
+        Falar com a Beltrame no WhatsApp
+      </a>
+      <a class="btn btn-outline-white" id="rotaBtn2" href="#" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#inicio" class="logo" aria-label="Beltrame Acessórios">
+          <span class="logo-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="logo-text"><strong>Beltrame</strong><small>Acessórios</small></span>
+        </a>
+        <p>Loja de MDFs, ferragens, perfis de alumínio, tintas e acessórios para marcenaria e movelaria em Teixeira de Freitas e região.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#vendedores">Vendedores</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul class="footer-contact">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ABC5F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Av. Panhossi, nº 139 — Jardim Liberdade<br>Teixeira de Freitas — BA · CEP: 45994-336</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ABC5F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.6 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+55 73 99999-5077</span>
+          </li>
+          <li>
+            <a data-wa="geral" href="#" rel="noopener" style="color:#ABC5F4;font-weight:600">Chamar no WhatsApp →</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Beltrame Acessórios <span class="dot">·</span> Teixeira de Freitas — BA</span>
+      <span>Todos os direitos reservados.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= WHATSAPP FLUTUANTE ================= -->
+<a class="wa-float" data-wa="geral" href="#" rel="noopener" aria-label="Falar com a Beltrame no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.4Z"/></svg>
+</a>
+
+<script>
+/* ============================================================
+   DADOS EDITÁVEIS — atualize produtos, categorias e contatos aqui
+   ============================================================ */
+const SITE = {
+  telefone: "+55 73 99999-5077",
+  whatsappNumero: "5573999995077", // apenas dígitos, com DDI
+  endereco: "Av. Panhossi, nº 139 — Jardim Liberdade, Teixeira de Freitas — BA, CEP: 45994-336",
+  mapsQuery: "Av. Panhossi, 139, Jardim Liberdade, Teixeira de Freitas - BA, 45994-336",
+  heroImagens: [
+    { titulo: "Produtos", tipo: "produtos", imagem: "" },
+    { titulo: "Escritório", tipo: "escritorio", imagem: "" },
+    { titulo: "Galpão", tipo: "galpao", imagem: "" }
+  ],
+  mensagens: {
+    geral: "Olá! Vim pelo site da Beltrame Acessórios e gostaria de mais informações.",
+    equipe: "Olá! Vim pelo site da Beltrame Acessórios e gostaria de falar com a equipe.",
+    produto: (nome) => `Olá! Vim pelo site da Beltrame Acessórios e gostaria de consultar este produto: ${nome}.`,
+    categoria: (cat) => `Olá! Vim pelo site da Beltrame Acessórios e gostaria de consultar os produtos da categoria ${cat}.`,
+    vendedor: (regiao, uf) => `Olá! Vim pelo site da Beltrame Acessórios e gostaria de falar com o vendedor da região de ${regiao} - ${uf}.`
+  },
+
+  // Quando tiver os números, preencha whatsappNumero apenas com dígitos: "5573999999999"
+  vendedores: [
+    { regiao: "São Mateus", uf: "ES", whatsappNumero: "" },
+    { regiao: "Nova Venécia", uf: "ES", whatsappNumero: "" },
+    { regiao: "Pedro Canário", uf: "ES", whatsappNumero: "" },
+    { regiao: "Teixeira de Freitas", uf: "BA", whatsappNumero: "" },
+    { regiao: "Eunápolis", uf: "BA", whatsappNumero: "" },
+    { regiao: "Ilhéus", uf: "BA", whatsappNumero: "" }
+  ],
+
+  categorias: [
+    { nome: "MDFs", visual: "v-mdf", descricao: "Variedade de padrões e opções para diferentes estilos de projeto.", icone: "board" },
+    { nome: "Ferragens", visual: "v-ferragens", descricao: "Soluções essenciais para montagem, funcionamento e acabamento de móveis.", icone: "gear" },
+    { nome: "Perfis de Alumínio", visual: "v-aluminio", descricao: "Perfis para projetos modernos, funcionais e sofisticados.", icone: "profile" },
+    { nome: "Tintas", visual: "v-tintas", descricao: "Produtos para acabamento e personalização dos seus projetos.", icone: "paint" },
+    { nome: "Acessórios para Movelaria", visual: "v-acessorios", descricao: "Soluções para tornar os móveis mais funcionais e completos.", icone: "plus" }
+  ],
+
+  // Filtros da vitrine (a chave "filtro" de cada produto deve corresponder a um destes)
+  filtros: ["Todos", "MDFs", "Ferragens", "Alumínio", "Acessórios", "Tintas"],
+
+  /* Estrutura de cada produto:
+     { name, category (rótulo exibido), filtro (grupo do filtro), description,
+       price (string ou null), badge ("Destaque" | "Novidade" | "Consulte" | ""),
+       visual (estilo do fundo), icone (ícone do card) } */
+  produtos: [
+    { name: "Chapa de MDF Branco", category: "Chapas de MDF", filtro: "MDFs",
+      description: "Opção versátil para interiores de móveis e projetos clean.",
+      price: null, badge: "Destaque", visual: "v-mdf-branco", icone: "board" },
+    { name: "Chapa de MDF Amadeirado", category: "Chapas de MDF", filtro: "MDFs",
+      description: "Padrões amadeirados para dar personalidade ao seu projeto.",
+      price: null, badge: "", visual: "v-mdf", icone: "board" },
+    { name: "Corrediça Telescópica", category: "Corrediças", filtro: "Ferragens",
+      description: "Deslizamento suave para gavetas de diferentes tamanhos.",
+      price: null, badge: "", visual: "v-ferragens", icone: "slide" },
+    { name: "Dobradiça com Amortecimento", category: "Dobradiças", filtro: "Ferragens",
+      description: "Fechamento suave e silencioso para portas de móveis.",
+      price: null, badge: "Destaque", visual: "v-ferragens", icone: "hinge" },
+    { name: "Puxador para Móveis", category: "Puxadores", filtro: "Acessórios",
+      description: "Modelos para complementar o acabamento do seu móvel.",
+      price: null, badge: "", visual: "v-acessorios", icone: "handle" },
+    { name: "Perfil de Alumínio", category: "Perfis de alumínio", filtro: "Alumínio",
+      description: "Perfis para portas, frentes e detalhes de móveis modernos.",
+      price: null, badge: "Novidade", visual: "v-aluminio", icone: "profile" },
+    { name: "Acessórios para Móveis", category: "Acessórios para móveis", filtro: "Acessórios",
+      description: "Itens que tornam os móveis mais práticos e funcionais.",
+      price: null, badge: "", visual: "v-acessorios", icone: "plus" },
+    { name: "Tintas e Acabamentos", category: "Tintas e acabamentos", filtro: "Tintas",
+      description: "Opções para pintura, proteção e acabamento dos projetos.",
+      price: null, badge: "Consulte", visual: "v-tintas", icone: "paint" }
+  ],
+
+  avaliacoes: [
+    { nome: "Cida Borges", texto: "Um mix de acessórios para móveis, além de trabalhar com diversas marcas de MDFs." },
+    { nome: "Renato Mafra de Carvalho", texto: "Excelente loja para comprar itens de marcenaria. Inclusive peças já cortadas." },
+    { nome: "Iago Caja", texto: "Loja muito boa, completa." }
+  ]
+};
+
+/* ============================================================
+   HELPERS
+   ============================================================ */
+const waLink = (msg) => `https://wa.me/${SITE.whatsappNumero}?text=${encodeURIComponent(msg)}`;
+const waLinkFor = (numero, msg) => `https://wa.me/${numero || SITE.whatsappNumero}?text=${encodeURIComponent(msg)}`;
+const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(SITE.mapsQuery)}`;
+
+const ICONS = {
+  board: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 12h18"/><path d="M9 5v14"/></svg>',
+  gear: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
+  profile: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18"/><path d="M10 3v18"/><path d="M14 3v18"/><path d="M18 3v18"/></svg>',
+  paint: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 11V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h12"/><path d="M19 7h2a1 1 0 0 1 1 1v3a2 2 0 0 1-2 2h-8v2"/><rect x="10" y="15" width="4" height="7" rx="1"/></svg>',
+  plus: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 11v5M9.5 13.5h5"/></svg>',
+  slide: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8" width="20" height="4" rx="1.5"/><rect x="6" y="14" width="16" height="4" rx="1.5"/><path d="M18 10h.01M10 16h.01"/></svg>',
+  hinge: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="7" height="18" rx="1.5"/><rect x="13" y="3" width="7" height="18" rx="1.5"/><path d="M7.5 7v.01M7.5 12v.01M7.5 17v.01M16.5 7v.01M16.5 12v.01M16.5 17v.01"/></svg>',
+  handle: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9v6M19 9v6"/><path d="M5 12h14"/><circle cx="5" cy="7.5" r="1.5"/><circle cx="19" cy="7.5" r="1.5"/></svg>'
+};
+
+// cor do ícone conforme o fundo do visual
+const iconColor = (visual) =>
+  (visual === "v-ferragens") ? "#ABC5F4" :
+  (visual === "v-tintas") ? "#FFFFFF" :
+  (visual === "v-mdf" ) ? "#4A3A28" :
+  (visual === "v-mdf-branco") ? "#8C857A" :
+  (visual === "v-aluminio") ? "#5B6672" : "#0249D9";
+
+/* ============================================================
+   RENDER — BANNER PRINCIPAL
+   ============================================================ */
+const heroCarousel = document.getElementById("heroCarousel");
+if (heroCarousel) {
+  heroCarousel.innerHTML = SITE.heroImagens.map((img, i) => {
+    const style = img.imagem
+      ? ` style="background-image:linear-gradient(90deg,rgba(8,13,19,.88) 0%,rgba(8,13,19,.62) 46%,rgba(8,13,19,.34) 100%),url('${img.imagem}')"`
+      : "";
+    return `<span class="hero-slide visual-${img.tipo || "produtos"}${i === 0 ? " active" : ""}"${style} aria-label="${img.titulo}"></span>`;
+  }).join("");
+
+  const heroSlides = [...heroCarousel.querySelectorAll(".hero-slide")];
+  const reduceHeroMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduceHeroMotion && heroSlides.length > 1) {
+    let heroIndex = 0;
+    window.setInterval(() => {
+      heroSlides[heroIndex].classList.remove("active");
+      heroIndex = (heroIndex + 1) % heroSlides.length;
+      heroSlides[heroIndex].classList.add("active");
+    }, 4500);
+  }
+}
+
+/* ============================================================
+   RENDER — VENDEDORES REGIONAIS
+   ============================================================ */
+const sellerGrid = document.getElementById("sellerGrid");
+if (sellerGrid) {
+  sellerGrid.innerHTML = SITE.vendedores.map((v, i) => `
+    <article class="seller-card reveal" style="transition-delay:${i * 55}ms">
+      <div class="seller-top">
+        <span class="seller-pin" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <div>
+          <span class="seller-area">${v.uf}</span>
+          <h3>${v.regiao}</h3>
+          <p>Atendimento comercial para ${v.regiao} e região.</p>
+        </div>
+      </div>
+      <div>
+        <a class="btn btn-primary" href="${waLinkFor(v.whatsappNumero, SITE.mensagens.vendedor(v.regiao, v.uf))}" target="_blank" rel="noopener" aria-label="Falar com o vendedor de ${v.regiao} no WhatsApp">Chamar no WhatsApp</a>
+        ${v.whatsappNumero ? "" : `<small class="seller-temp">Número individual pendente. Temporariamente envia para o WhatsApp geral.</small>`}
+      </div>
+    </article>
+  `).join("");
+}
+
+/* ============================================================
+   RENDER — CATEGORIAS
+   ============================================================ */
+document.getElementById("catGrid").innerHTML = SITE.categorias.map((c, i) => `
+  <article class="cat-card reveal" style="transition-delay:${i * 60}ms">
+    <div class="cat-visual ${c.visual}">
+      <span class="icon-chip" style="color:#0249D9" aria-hidden="true">${ICONS[c.icone].replace(/34/g, "24")}</span>
+    </div>
+    <div class="cat-body">
+      <h3>${c.nome}</h3>
+      <p>${c.descricao}</p>
+      <a class="cat-link" href="${waLink(SITE.mensagens.categoria(c.nome))}" rel="noopener" aria-label="Consultar produtos da categoria ${c.nome} no WhatsApp">
+        Consultar produtos
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </article>
+`).join("");
+
+/* ============================================================
+   RENDER — VITRINE + FILTROS
+   ============================================================ */
+const prodGrid = document.getElementById("prodGrid");
+const filtersEl = document.getElementById("filters");
+
+function badgeHtml(b) {
+  if (!b) return "";
+  const azul = (b === "Novidade") ? " azul" : "";
+  return `<span class="badge${azul}">${b}</span>`;
+}
+
+function renderProdutos(filtro) {
+  const lista = (filtro === "Todos")
+    ? SITE.produtos
+    : SITE.produtos.filter(p => p.filtro === filtro);
+
+  if (!lista.length) {
+    prodGrid.innerHTML = `<p class="prod-empty">Nenhum produto nesta categoria por enquanto — fale com a nossa equipe pelo WhatsApp.</p>`;
+    return;
+  }
+
+  prodGrid.innerHTML = lista.map((p, i) => `
+    <article class="prod-card reveal in" style="transition-delay:${i * 40}ms">
+      <div class="prod-visual ${p.visual}">
+        ${badgeHtml(p.badge)}
+        <span style="color:${iconColor(p.visual)}" aria-hidden="true">${ICONS[p.icone]}</span>
+      </div>
+      <div class="prod-body">
+        <span class="prod-cat">${p.category}</span>
+        <h3>${p.name}</h3>
+        <p>${p.description}</p>
+        <span class="prod-price ${p.price ? "" : "consultar"}">${p.price ? p.price : "Consulte disponibilidade"}</span>
+        <a class="btn btn-primary" href="${waLink(SITE.mensagens.produto(p.name))}" rel="noopener" aria-label="Consultar ${p.name} no WhatsApp">Consultar no WhatsApp</a>
+      </div>
+    </article>
+  `).join("");
+}
+
+filtersEl.innerHTML = SITE.filtros.map((f, i) =>
+  `<button class="filter-btn${i === 0 ? " active" : ""}" role="tab" aria-selected="${i === 0}" data-filtro="${f}">${f}</button>`
+).join("");
+
+filtersEl.addEventListener("click", (e) => {
+  const btn = e.target.closest(".filter-btn");
+  if (!btn) return;
+  filtersEl.querySelectorAll(".filter-btn").forEach(b => {
+    b.classList.toggle("active", b === btn);
+    b.setAttribute("aria-selected", b === btn ? "true" : "false");
+  });
+  renderProdutos(btn.dataset.filtro);
+});
+
+renderProdutos("Todos");
+
+/* ============================================================
+   RENDER — AVALIAÇÕES
+   ============================================================ */
+const star = '<svg width="15" height="15" viewBox="0 0 24 24" fill="#FA8F23" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>';
+document.getElementById("revGrid").innerHTML = SITE.avaliacoes.map((r, i) => `
+  <article class="rev-card reveal" style="transition-delay:${i * 70}ms">
+    <span class="stars" aria-label="Avaliação de cinco estrelas">${star.repeat(5)}</span>
+    <blockquote>“${r.texto}”</blockquote>
+    <div class="rev-author">
+      <span class="rev-avatar" aria-hidden="true">${r.nome.trim().charAt(0)}</span>
+      <span><strong>${r.nome}</strong><small>Avaliação no Google</small></span>
+    </div>
+  </article>
+`).join("");
+
+/* ============================================================
+   LINKS — WhatsApp geral e rotas
+   ============================================================ */
+document.querySelectorAll("[data-wa]").forEach(el => {
+  const tipo = el.dataset.wa;
+  const msg = (tipo === "equipe") ? SITE.mensagens.equipe : SITE.mensagens.geral;
+  el.href = waLink(msg);
+  el.target = "_blank";
+});
+["rotaBtn", "rotaBtn2", "mapsLink"].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.href = mapsLink;
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* ============================================================
+   HEADER — scroll + menu mobile
+   ============================================================ */
+const header = document.getElementById("header");
+const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
+window.addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+
+const hamburger = document.getElementById("hamburger");
+const mobileNav = document.getElementById("mobileNav");
+function toggleMenu(force) {
+  const open = (typeof force === "boolean") ? force : !mobileNav.classList.contains("open");
+  mobileNav.classList.toggle("open", open);
+  hamburger.classList.toggle("open", open);
+  document.body.classList.toggle("menu-open", open);
+  hamburger.setAttribute("aria-expanded", String(open));
+  hamburger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+}
+hamburger.addEventListener("click", () => toggleMenu());
+mobileNav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => toggleMenu(false)));
+document.addEventListener("click", (e) => {
+  if (!mobileNav.classList.contains("open")) return;
+  if (mobileNav.contains(e.target) || hamburger.contains(e.target)) return;
+  toggleMenu(false);
+});
+window.addEventListener("keydown", (e) => { if (e.key === "Escape") toggleMenu(false); });
+window.addEventListener("resize", () => { if (window.innerWidth > 760) toggleMenu(false); });
+
+/* ============================================================
+   REVEAL ON SCROLL (respeita prefers-reduced-motion)
+   ============================================================ */
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (reduce || !("IntersectionObserver" in window)) {
+  document.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
+} else {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
