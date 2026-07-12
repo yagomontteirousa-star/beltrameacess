@@ -43,9 +43,10 @@ O que foi corrigido neste pacote:
 - Corrigida a pequena fresta restante no card de Acessorios para Movelaria da home.
 - Corrigida a camada dos icones dos cards de categorias, que ficavam parcialmente atras da area branca.
 - Ajustado o espacamento dos botoes "Adicionar a lista" nos cards de produtos.
+- Reduzido o balao/seletor de quantidade dos produtos antes de abrir os detalhes.
 - Padronizado o preenchimento das imagens no modal de detalhes do produto.
-- Reduzido o seletor de quantidade do modal e alinhado ao lado do botao de adicionar tambem no celular.
-- Travada a rolagem da pagina de fundo quando o modal de detalhes do produto esta aberto.
+- Removido o espaco branco ao lado do botao + no seletor de quantidade do modal.
+- Melhorada a trava e restauracao de scroll ao abrir/fechar detalhes de produto, mantendo a tela no mesmo ponto.
 - Corrigida a cor do botao de menu mobile para manter fundo transparente e linhas brancas.
 - Reforcada a correcao das imagens com overflow hidden, display block, line-height zerado e cobertura alem da borda interna.
 - Adicionado fechamento ao clicar fora para menu mobile, lista de consulta e detalhes de produto.

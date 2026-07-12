@@ -117,12 +117,12 @@ h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.12;letter-spacing:-.02em;co
 .unit{font-size:.72rem;font-weight:800;color:#697584}
 .details-hint{font-size:.72rem;font-weight:900;color:var(--azul-700)}
 .hint{font-size:.72rem;color:#697584}
-.quantity-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;align-items:center;margin-top:4px;width:100%;min-width:0}
-.qty-control{display:flex;align-items:center;border:1px solid var(--borda);border-radius:10px;overflow:hidden;background:#fff;min-height:43px;min-width:0}
-.qty-control button{width:30px;align-self:stretch;background:var(--azul-bg);color:var(--azul-700);font-weight:900;font-size:1.02rem}
-.qty-control input{width:30px;border:0;text-align:center;font-weight:900;color:var(--ink);outline:0}
+.quantity-row{display:grid;grid-template-columns:78px minmax(0,1fr);gap:8px;align-items:center;margin-top:4px;width:100%;min-width:0}
+.qty-control{display:flex;align-items:center;border:1px solid var(--borda);border-radius:10px;overflow:hidden;background:#fff;min-height:39px;min-width:0}
+.qty-control button{width:26px;flex:0 0 26px;align-self:stretch;background:var(--azul-bg);color:var(--azul-700);font-weight:900;font-size:.96rem}
+.qty-control input{width:24px;flex:0 0 24px;border:0;text-align:center;font-weight:900;color:var(--ink);outline:0}
 .qty-control input::-webkit-outer-spin-button,.qty-control input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.add-btn{min-height:43px;padding-inline:8px;font-size:.84rem;width:100%;min-width:0;white-space:normal;text-align:center}
+.add-btn{min-height:39px;padding-inline:8px;font-size:.82rem;width:100%;min-width:0;white-space:normal;text-align:center}
 .quote-fab{display:none}
 .quote-minimize{display:none}
 .quote-panel{
@@ -166,9 +166,9 @@ body.detail-open{overflow:hidden}
 .detail-list{display:flex;flex-direction:column;gap:8px}
 .detail-list li{list-style:none;display:flex;gap:8px;font-size:.9rem;color:var(--texto)}
 .detail-list li::before{content:"";width:7px;height:7px;border-radius:999px;background:var(--laranja);flex:0 0 7px;margin-top:9px}
-.detail-actions{display:grid;grid-template-columns:112px minmax(0,1fr);gap:8px;margin-top:4px;align-items:center}
+.detail-actions{display:grid;grid-template-columns:78px minmax(0,1fr);gap:8px;margin-top:4px;align-items:center}
 .detail-actions .btn{width:100%;min-width:0}
-.modal-qty{min-height:48px}
+.modal-qty{min-height:48px;width:78px}
 .detail-note{font-size:.78rem;color:#697584;line-height:1.45}
 .footer{background:var(--azul-900);color:#AFC8D6;padding:28px 0}
 .footer-inner{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap;font-size:.86rem}
@@ -199,10 +199,10 @@ body.detail-open{overflow:hidden}
   .body p{font-size:.76rem;line-height:1.35}
   .price{font-size:.9rem}.unit,.details-hint{font-size:.64rem}
   .hint{display:none}
-  .quantity-row{grid-template-columns:1fr;gap:7px}
+  .quantity-row{grid-template-columns:72px minmax(0,1fr);gap:7px}
   .qty-control{min-height:38px}
-  .qty-control button{width:36px}
-  .qty-control input{width:100%}
+  .qty-control button{width:24px;flex-basis:24px}
+  .qty-control input{width:22px;flex-basis:22px}
   .add-btn{width:100%;min-height:40px;font-size:.78rem;padding:10px 8px}
   .quote-fab{
     position:fixed;right:16px;bottom:16px;z-index:120;display:flex;align-items:center;justify-content:center;font-size:1.45rem;
@@ -234,9 +234,9 @@ body.detail-open{overflow:hidden}
   .product-detail h2{padding-right:36px}
   .detail-price-box{align-items:flex-start;flex-direction:column}
   .detail-info{grid-template-columns:1fr}
-  .detail-actions{grid-template-columns:96px minmax(0,1fr);gap:8px}
+  .detail-actions{grid-template-columns:72px minmax(0,1fr);gap:8px}
   .detail-actions .btn{min-height:40px;font-size:.78rem;padding:10px 8px}
-  .modal-qty{min-height:40px}
+  .modal-qty{min-height:40px;width:72px}
 }
 </style>
 </head>
@@ -420,6 +420,7 @@ const quoteItems = new Map();
 let selectedProductId = null;
 let outsideListenerActive = false;
 let detailScrollY = 0;
+let pendingDetailScrollY = null;
 
 function isQuoteOpen() {
   return document.body.classList.contains("quote-open");
@@ -433,23 +434,37 @@ function isDetailOpen() {
   return productModal.classList.contains("open");
 }
 
-function lockPageBehindModal() {
-  detailScrollY = window.scrollY || document.documentElement.scrollTop || 0;
+function lockPageBehindModal(scrollY) {
+  detailScrollY = scrollY ?? window.scrollY ?? document.documentElement.scrollTop ?? 0;
+  const html = document.documentElement;
+  const previousScrollBehavior = html.style.scrollBehavior;
+  html.style.scrollBehavior = "auto";
+  window.scrollTo(0, detailScrollY);
   document.body.style.position = "fixed";
   document.body.style.top = `-${detailScrollY}px`;
   document.body.style.left = "0";
   document.body.style.right = "0";
   document.body.style.width = "100%";
+  requestAnimationFrame(() => {
+    html.style.scrollBehavior = previousScrollBehavior;
+  });
 }
 
 function unlockPageBehindModal() {
   const restoreY = detailScrollY;
+  const html = document.documentElement;
+  const previousScrollBehavior = html.style.scrollBehavior;
+  html.style.scrollBehavior = "auto";
   document.body.style.position = "";
   document.body.style.top = "";
   document.body.style.left = "";
   document.body.style.right = "";
   document.body.style.width = "";
   window.scrollTo(0, restoreY);
+  requestAnimationFrame(() => {
+    window.scrollTo(0, restoreY);
+    html.style.scrollBehavior = previousScrollBehavior;
+  });
 }
 
 function syncOutsideListener() {
@@ -582,6 +597,8 @@ function setInputQty(id, qty) {
 }
 
 function openProductDetail(id) {
+  const scrollYBeforeDetail = pendingDetailScrollY ?? window.scrollY ?? document.documentElement.scrollTop ?? 0;
+  pendingDetailScrollY = null;
   const product = getProduct(id);
   if (!product) return;
   closeQuote();
@@ -627,8 +644,12 @@ function openProductDetail(id) {
   productModal.classList.add("open");
   productModal.setAttribute("aria-hidden", "false");
   document.body.classList.add("detail-open");
-  lockPageBehindModal();
-  modalClose.focus();
+  lockPageBehindModal(scrollYBeforeDetail);
+  try {
+    modalClose.focus({ preventScroll: true });
+  } catch (e) {
+    modalClose.focus();
+  }
   syncOutsideListener();
 }
 
@@ -718,6 +739,12 @@ filters.addEventListener("click", (e) => {
   renderProducts();
   history.replaceState(null, "", `produtos.html?categoria=${encodeURIComponent(filtroAtual)}`);
 });
+
+grid.addEventListener("pointerdown", (e) => {
+  if (e.target.closest("button,input,a")) return;
+  const card = e.target.closest(".card");
+  pendingDetailScrollY = card?.dataset.product ? (window.scrollY || document.documentElement.scrollTop || 0) : null;
+}, true);
 
 grid.addEventListener("click", (e) => {
   const plus = e.target.closest("[data-qty-plus]");
