@@ -23,11 +23,12 @@
   --container:1160px;--font:'Manrope','Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--font);color:var(--texto);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none}
+body{font-family:var(--font);color:var(--texto);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none;position:relative}
 a{text-decoration:none;color:inherit}
 button{font-family:inherit;cursor:pointer;border:0}
 .container{max-width:var(--container);margin:0 auto;padding:0 24px}
+main,.catalog,.toolbar,.shop-layout,.grid{max-width:100%;min-width:0}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:var(--radius-sm);
   font-weight:800;font-size:.92rem;line-height:1.1;transition:.2s ease;white-space:nowrap;
@@ -93,12 +94,13 @@ h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.12;letter-spacing:-.02em;co
 .filter-btn:hover{border-color:var(--azul);color:var(--azul-700)}
 .filter-btn.active{background:var(--azul-600);border-color:var(--azul-600);color:#fff}
 .shop-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .card{background:#fff;border:1px solid var(--borda);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-soft);display:flex;flex-direction:column;transition:.22s ease;cursor:pointer}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--azul-claro)}
 .card:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
-.photo{height:140px;background:var(--azul-bg);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo{height:140px;background:var(--azul-bg);position:relative;display:block;overflow:hidden;width:100%;line-height:0;font-size:0;border-radius:var(--radius) var(--radius) 0 0}
+.photo img{position:absolute;inset:-3px;width:calc(100% + 6px);height:calc(100% + 6px);max-width:none;object-fit:cover;object-position:center;display:block;margin:0;padding:0;border:0;transform:scale(1.08);transform-origin:center}
+.card:hover .photo img{transform:scale(1.08)}
 .placeholder{position:absolute;inset:0;background-size:cover;background-position:center}
 .ph-mdf{background:repeating-linear-gradient(93deg,#E8DCC8 0 9px,#C9AE83 9px 16px,#F5F5F2 16px 27px,#6B5540 27px 35px)}
 .ph-ferragens{background:linear-gradient(135deg,#131A22,#2B3540)}
@@ -106,7 +108,7 @@ h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.12;letter-spacing:-.02em;co
 .ph-tintas{background:linear-gradient(115deg,var(--azul) 0 36%,var(--azul-claro) 36% 58%,var(--laranja) 58% 78%,var(--grafite) 78%)}
 .ph-acessorios{background:linear-gradient(135deg,#F2F6FE,#D9E7FC)}
 .photo-badge{position:absolute;left:12px;top:12px;background:rgba(12,17,21,.76);color:#fff;font-size:.7rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:7px;backdrop-filter:blur(4px)}
-.body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body{padding:15px;display:flex;flex-direction:column;gap:8px;flex:1}
 .cat{font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--azul-700)}
 .body h3{font-size:.98rem;color:var(--ink);line-height:1.2}
 .body p{font-size:.84rem;flex:1}
@@ -119,6 +121,7 @@ h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.12;letter-spacing:-.02em;co
 .qty-control{display:flex;align-items:center;border:1px solid var(--borda);border-radius:10px;overflow:hidden;background:#fff;min-height:43px}
 .qty-control button{width:30px;align-self:stretch;background:var(--azul-bg);color:var(--azul-700);font-weight:900;font-size:1.02rem}
 .qty-control input{width:30px;border:0;text-align:center;font-weight:900;color:var(--ink);outline:0}
+.qty-control input::-webkit-outer-spin-button,.qty-control input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .add-btn{min-height:43px;padding-inline:10px;font-size:.84rem}
 .quote-fab{display:none}
 .quote-minimize{display:none}
@@ -146,8 +149,8 @@ body.detail-open{overflow:hidden}
 .product-dialog{width:min(940px,100%);max-height:92dvh;overflow:auto;background:#fff;border-radius:18px;box-shadow:0 24px 70px rgba(12,17,21,.32);position:relative}
 .modal-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:12px;background:var(--azul-bg);color:var(--azul-700);font-size:1.35rem;font-weight:900;z-index:2}
 .product-detail{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:0}
-.product-detail-photo{min-height:360px;background:var(--azul-bg);position:relative;overflow:hidden}
-.product-detail-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.product-detail-photo{min-height:360px;background:var(--azul-bg);position:relative;overflow:hidden;line-height:0;font-size:0}
+.product-detail-photo img{position:absolute;inset:-3px;width:calc(100% + 6px);height:calc(100% + 6px);max-width:none;object-fit:cover;object-position:center;display:block;margin:0;padding:0;border:0}
 .product-detail-body{padding:34px;display:flex;flex-direction:column;gap:16px}
 .detail-cat{font-size:.75rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--azul-700)}
 .product-detail h2{font-size:clamp(1.45rem,3vw,2.15rem);line-height:1.12;color:var(--ink);padding-right:34px}
@@ -184,9 +187,11 @@ body.detail-open{overflow:hidden}
 @media (max-width:620px){
   .container{padding:0 18px}.hero{padding:124px 0 42px}.hero-actions .btn{width:100%;min-height:48px}
   .catalog{padding-bottom:110px}
-  .toolbar{align-items:flex-start}.toolbar h2{width:100%}.filters{justify-content:flex-start;width:auto;max-width:none;margin-inline:-18px;padding:0 18px 6px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .toolbar{align-items:flex-start;min-width:0}.toolbar h2{width:100%}.filters{justify-content:flex-start;width:100%;max-width:100%;margin-inline:0;padding:0 0 6px;box-sizing:border-box}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
   .photo{height:118px}
+  .photo img{inset:-4px;width:calc(100% + 8px);height:calc(100% + 8px);transform:scale(1.14)}
+  .card:hover .photo img{transform:scale(1.14)}
   .body{padding:11px;gap:7px}
   .cat{font-size:.62rem}
   .body h3{font-size:.86rem}
@@ -406,8 +411,75 @@ const mobileNav = document.getElementById("mobileNav");
 const productModal = document.getElementById("productModal");
 const productDetail = document.getElementById("productDetail");
 const modalClose = document.getElementById("modalClose");
+const quotePanel = document.querySelector(".quote-panel");
+const productDialog = document.querySelector(".product-dialog");
 const quoteItems = new Map();
 let selectedProductId = null;
+let outsideListenerActive = false;
+
+function isQuoteOpen() {
+  return document.body.classList.contains("quote-open");
+}
+
+function isMenuOpen() {
+  return !!mobileNav?.classList.contains("open");
+}
+
+function isDetailOpen() {
+  return productModal.classList.contains("open");
+}
+
+function syncOutsideListener() {
+  const shouldListen = isQuoteOpen() || isMenuOpen() || isDetailOpen();
+  if (shouldListen && !outsideListenerActive) {
+    document.addEventListener("pointerdown", handleOutsidePointerDown, true);
+    outsideListenerActive = true;
+  }
+  if (!shouldListen && outsideListenerActive) {
+    document.removeEventListener("pointerdown", handleOutsidePointerDown, true);
+    outsideListenerActive = false;
+  }
+}
+
+function closeQuote() {
+  document.body.classList.remove("quote-open");
+  syncOutsideListener();
+}
+
+function openQuote() {
+  closeProductDetail(false);
+  closeMenu(false);
+  document.body.classList.add("quote-open");
+  syncOutsideListener();
+}
+
+function closeMenu(sync = true) {
+  mobileNav?.classList.remove("open");
+  hamburger?.classList.remove("open");
+  document.body.classList.remove("menu-open");
+  hamburger?.setAttribute("aria-expanded", "false");
+  hamburger?.setAttribute("aria-label", "Abrir menu");
+  if (sync) syncOutsideListener();
+}
+
+function openMenu() {
+  closeQuote();
+  closeProductDetail(false);
+  mobileNav?.classList.add("open");
+  hamburger?.classList.add("open");
+  document.body.classList.add("menu-open");
+  hamburger?.setAttribute("aria-expanded", "true");
+  hamburger?.setAttribute("aria-label", "Fechar menu");
+  syncOutsideListener();
+}
+
+function handleOutsidePointerDown(e) {
+  const target = e.target;
+  if (isDetailOpen() && !productDialog?.contains(target)) closeProductDetail(false);
+  if (isQuoteOpen() && !quotePanel?.contains(target) && !quoteFab?.contains(target)) closeQuote();
+  if (isMenuOpen() && !mobileNav?.contains(target) && !hamburger?.contains(target)) closeMenu(false);
+  syncOutsideListener();
+}
 
 function productInfo(p) {
   return PRODUCT_INFO[p.id] || {
@@ -460,7 +532,7 @@ function renderProducts() {
         <div class="quantity-row">
           <div class="qty-control" aria-label="Quantidade para ${p.nome}">
             <button type="button" data-qty-minus="${p.id}" aria-label="Diminuir quantidade de ${p.nome}">-</button>
-            <input id="qty-${p.id}" type="number" min="1" value="1" inputmode="numeric" aria-label="Quantidade de ${p.nome}">
+            <input id="qty-${p.id}" type="text" value="1" inputmode="numeric" pattern="[0-9]*" autocomplete="off" aria-label="Quantidade de ${p.nome}">
             <button type="button" data-qty-plus="${p.id}" aria-label="Aumentar quantidade de ${p.nome}">+</button>
           </div>
           <button class="btn btn-primary add-btn" type="button" data-add="${p.id}">Adicionar à lista</button>
@@ -489,6 +561,8 @@ function setInputQty(id, qty) {
 function openProductDetail(id) {
   const product = getProduct(id);
   if (!product) return;
+  closeQuote();
+  closeMenu(false);
   const info = productInfo(product);
   selectedProductId = id;
   productDetail.innerHTML = `
@@ -519,7 +593,7 @@ function openProductDetail(id) {
       <div class="detail-actions">
         <div class="qty-control modal-qty" aria-label="Quantidade para ${product.nome}">
           <button type="button" data-modal-minus aria-label="Diminuir quantidade">-</button>
-          <input id="modalQty" type="number" min="1" value="1" inputmode="numeric" aria-label="Quantidade de ${product.nome}">
+          <input id="modalQty" type="text" value="1" inputmode="numeric" pattern="[0-9]*" autocomplete="off" aria-label="Quantidade de ${product.nome}">
           <button type="button" data-modal-plus aria-label="Aumentar quantidade">+</button>
         </div>
         <button class="btn btn-primary" type="button" data-modal-add>Adicionar à lista</button>
@@ -531,13 +605,15 @@ function openProductDetail(id) {
   productModal.setAttribute("aria-hidden", "false");
   document.body.classList.add("detail-open");
   modalClose.focus();
+  syncOutsideListener();
 }
 
-function closeProductDetail() {
+function closeProductDetail(sync = true) {
   productModal.classList.remove("open");
   productModal.setAttribute("aria-hidden", "true");
   document.body.classList.remove("detail-open");
   selectedProductId = null;
+  if (sync) syncOutsideListener();
 }
 
 function modalQtyValue() {
@@ -670,16 +746,17 @@ clearList.addEventListener("click", () => {
 });
 
 quoteFab.addEventListener("click", () => {
-  document.body.classList.add("quote-open");
+  openQuote();
 });
 
 quoteMinimize.addEventListener("click", () => {
-  document.body.classList.remove("quote-open");
+  closeQuote();
 });
 
 window.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
-    document.body.classList.remove("quote-open");
+    closeQuote();
+    closeMenu();
     closeProductDetail();
   }
 });
@@ -700,23 +777,18 @@ productDetail.addEventListener("click", (e) => {
   if (add && selectedProductId) {
     addToQuote(selectedProductId, modalQtyValue());
     closeProductDetail();
-    document.body.classList.add("quote-open");
+    openQuote();
   }
 });
 
 hamburger?.addEventListener("click", () => {
-  const isOpen = mobileNav.classList.toggle("open");
-  hamburger.classList.toggle("open", isOpen);
-  document.body.classList.toggle("menu-open", isOpen);
-  hamburger.setAttribute("aria-expanded", String(isOpen));
+  if (isMenuOpen()) closeMenu();
+  else openMenu();
 });
 
 mobileNav?.addEventListener("click", (e) => {
   if (!e.target.closest("a")) return;
-  mobileNav.classList.remove("open");
-  hamburger?.classList.remove("open");
-  document.body.classList.remove("menu-open");
-  hamburger?.setAttribute("aria-expanded", "false");
+  closeMenu();
 });
 
 const header = document.querySelector(".header");

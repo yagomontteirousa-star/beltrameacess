@@ -1,0 +1,47 @@
+Passo a passo para atualizar no GitHub
+
+1. Extraia este ZIP no seu computador.
+
+2. Abra a pasta extraida e confirme que estes arquivos estao na raiz:
+   - index.html
+   - produtos.html
+   - assets/
+   - apple-touch-icon.png
+   - og-image.jpg
+
+3. Abra o repositorio do site no GitHub.
+
+4. Clique em Add file > Upload files.
+
+5. Arraste todos os arquivos e pastas extraidos para a tela do GitHub.
+
+6. Quando o GitHub perguntar sobre arquivos com o mesmo nome, mantenha a substituicao.
+
+7. Em Commit changes, escreva uma mensagem como:
+   Atualiza site Beltrame apos checkup
+
+8. Clique em Commit changes.
+
+9. Se o site estiver ligado na Vercel, ela deve atualizar sozinha apos o commit.
+
+10. Depois que a Vercel terminar, abra o link do site e confira:
+    - pagina inicial;
+    - botao Produtos;
+    - pagina produtos.html;
+    - filtros de categorias;
+    - lista de consulta pelo WhatsApp;
+    - visual no celular.
+
+O que foi corrigido neste pacote:
+- Ajuste na pagina produtos.html para remover deslocamento lateral no mobile.
+- Reforcada a protecao contra arrasto horizontal da pagina no celular.
+- Mantidos 2 produtos por linha no celular.
+- Mantida a lista de consulta como botao flutuante no celular.
+- Removidas as setas nativas dos campos de quantidade nos produtos.
+- Ajustadas as imagens dos produtos para preencherem melhor o quadro dos cards.
+- Corrigida a fresta lateral das imagens dos cards, que antes so preenchia no hover.
+- Corrigida a pequena fresta restante no card de Acessorios para Movelaria da home.
+- Reforcada a correcao das imagens com overflow hidden, display block, line-height zerado e cobertura alem da borda interna.
+- Adicionado fechamento ao clicar fora para menu mobile, lista de consulta e detalhes de produto.
+- Adicionado mais respiro visual entre cards e controles de produto.
+- Conferidos links principais, imagens, filtros, modal de produto, WhatsApp e responsividade mobile.
