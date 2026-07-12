@@ -180,9 +180,9 @@ h3{font-size:1.08rem;font-weight:700}
 .header .btn{padding:11px 20px;font-size:.88rem}
 .header .btn-primary{background:#fff;color:var(--azul-700)}
 .header .btn-primary:hover{background:var(--azul-100);color:var(--azul-800);box-shadow:0 8px 20px rgba(6,55,79,.22)}
-.hamburger{display:none;width:46px;height:46px;border-radius:10px;align-items:center;justify-content:center}
-.hamburger:hover{background:rgba(255,255,255,.16)}
-.hamburger span{display:block;width:24px;height:2.5px;background:#fff;border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+.hamburger{display:none;width:46px;height:46px;border-radius:10px;align-items:center;justify-content:center;background:transparent!important}
+.hamburger:hover,.hamburger:focus-visible,.hamburger.open{background:rgba(6,55,79,.18)!important}
+.hamburger span{display:block;width:24px;height:2.5px;background:#fff!important;border-radius:2px;transition:transform .25s ease,opacity .25s ease}
 .hamburger span+span{margin-top:5px}
 .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .hamburger.open span:nth-child(2){opacity:0}

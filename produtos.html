@@ -61,9 +61,9 @@ main,.catalog,.toolbar,.shop-layout,.grid{max-width:100%;min-width:0}
 .header .btn{padding:11px 20px;font-size:.88rem}
 .header .btn-primary{background:#fff;color:var(--azul-700)}
 .header .btn-primary:hover{background:var(--azul-100);color:var(--azul-800);box-shadow:0 8px 20px rgba(6,55,79,.22)}
-.hamburger{display:none;width:46px;height:46px;border-radius:10px;align-items:center;justify-content:center}
-.hamburger:hover{background:rgba(255,255,255,.16)}
-.hamburger span{display:block;width:24px;height:2.5px;background:#fff;border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+.hamburger{display:none;width:46px;height:46px;border-radius:10px;align-items:center;justify-content:center;background:transparent!important}
+.hamburger:hover,.hamburger:focus-visible,.hamburger.open{background:rgba(6,55,79,.18)!important}
+.hamburger span{display:block;width:24px;height:2.5px;background:#fff!important;border-radius:2px;transition:transform .25s ease,opacity .25s ease}
 .hamburger span+span{margin-top:5px}
 .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .hamburger.open span:nth-child(2){opacity:0}
@@ -108,7 +108,7 @@ h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.12;letter-spacing:-.02em;co
 .ph-tintas{background:linear-gradient(115deg,var(--azul) 0 36%,var(--azul-claro) 36% 58%,var(--laranja) 58% 78%,var(--grafite) 78%)}
 .ph-acessorios{background:linear-gradient(135deg,#F2F6FE,#D9E7FC)}
 .photo-badge{position:absolute;left:12px;top:12px;background:rgba(12,17,21,.76);color:#fff;font-size:.7rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:7px;backdrop-filter:blur(4px)}
-.body{padding:15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body{padding:15px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .cat{font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--azul-700)}
 .body h3{font-size:.98rem;color:var(--ink);line-height:1.2}
 .body p{font-size:.84rem;flex:1}
@@ -117,12 +117,12 @@ h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.12;letter-spacing:-.02em;co
 .unit{font-size:.72rem;font-weight:800;color:#697584}
 .details-hint{font-size:.72rem;font-weight:900;color:var(--azul-700)}
 .hint{font-size:.72rem;color:#697584}
-.quantity-row{display:grid;grid-template-columns:92px 1fr;gap:8px;align-items:center;margin-top:4px}
-.qty-control{display:flex;align-items:center;border:1px solid var(--borda);border-radius:10px;overflow:hidden;background:#fff;min-height:43px}
+.quantity-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;align-items:center;margin-top:4px;width:100%;min-width:0}
+.qty-control{display:flex;align-items:center;border:1px solid var(--borda);border-radius:10px;overflow:hidden;background:#fff;min-height:43px;min-width:0}
 .qty-control button{width:30px;align-self:stretch;background:var(--azul-bg);color:var(--azul-700);font-weight:900;font-size:1.02rem}
 .qty-control input{width:30px;border:0;text-align:center;font-weight:900;color:var(--ink);outline:0}
 .qty-control input::-webkit-outer-spin-button,.qty-control input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.add-btn{min-height:43px;padding-inline:10px;font-size:.84rem}
+.add-btn{min-height:43px;padding-inline:8px;font-size:.84rem;width:100%;min-width:0;white-space:normal;text-align:center}
 .quote-fab{display:none}
 .quote-minimize{display:none}
 .quote-panel{
@@ -148,9 +148,9 @@ body.detail-open{overflow:hidden}
 .product-modal.open{display:flex}
 .product-dialog{width:min(940px,100%);max-height:92dvh;overflow:auto;background:#fff;border-radius:18px;box-shadow:0 24px 70px rgba(12,17,21,.32);position:relative}
 .modal-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:12px;background:var(--azul-bg);color:var(--azul-700);font-size:1.35rem;font-weight:900;z-index:2}
-.product-detail{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:0}
-.product-detail-photo{min-height:360px;background:var(--azul-bg);position:relative;overflow:hidden;line-height:0;font-size:0}
-.product-detail-photo img{position:absolute;inset:-3px;width:calc(100% + 6px);height:calc(100% + 6px);max-width:none;object-fit:cover;object-position:center;display:block;margin:0;padding:0;border:0}
+.product-detail{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:0;align-items:stretch}
+.product-detail-photo{height:100%;min-height:520px;background:var(--azul-bg);position:relative;overflow:hidden;line-height:0;font-size:0}
+.product-detail-photo img{position:absolute;inset:-5px;width:calc(100% + 10px);height:calc(100% + 10px);max-width:none;object-fit:cover;object-position:center;display:block;margin:0;padding:0;border:0;transform:scale(1.03);transform-origin:center}
 .product-detail-body{padding:34px;display:flex;flex-direction:column;gap:16px}
 .detail-cat{font-size:.75rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--azul-700)}
 .product-detail h2{font-size:clamp(1.45rem,3vw,2.15rem);line-height:1.12;color:var(--ink);padding-right:34px}
@@ -166,7 +166,8 @@ body.detail-open{overflow:hidden}
 .detail-list{display:flex;flex-direction:column;gap:8px}
 .detail-list li{list-style:none;display:flex;gap:8px;font-size:.9rem;color:var(--texto)}
 .detail-list li::before{content:"";width:7px;height:7px;border-radius:999px;background:var(--laranja);flex:0 0 7px;margin-top:9px}
-.detail-actions{display:grid;grid-template-columns:130px 1fr;gap:10px;margin-top:4px}
+.detail-actions{display:grid;grid-template-columns:112px minmax(0,1fr);gap:8px;margin-top:4px;align-items:center}
+.detail-actions .btn{width:100%;min-width:0}
 .modal-qty{min-height:48px}
 .detail-note{font-size:.78rem;color:#697584;line-height:1.45}
 .footer{background:var(--azul-900);color:#AFC8D6;padding:28px 0}
@@ -228,12 +229,14 @@ body.detail-open{overflow:hidden}
   .product-modal{padding:12px;align-items:flex-end}
   .product-dialog{max-height:92dvh;border-radius:16px 16px 0 0}
   .product-detail{grid-template-columns:1fr}
-  .product-detail-photo{min-height:220px;max-height:280px}
+  .product-detail-photo{height:auto;min-height:220px;max-height:280px}
   .product-detail-body{padding:24px 18px 20px}
   .product-detail h2{padding-right:36px}
   .detail-price-box{align-items:flex-start;flex-direction:column}
   .detail-info{grid-template-columns:1fr}
-  .detail-actions{grid-template-columns:1fr}
+  .detail-actions{grid-template-columns:96px minmax(0,1fr);gap:8px}
+  .detail-actions .btn{min-height:40px;font-size:.78rem;padding:10px 8px}
+  .modal-qty{min-height:40px}
 }
 </style>
 </head>
@@ -416,6 +419,7 @@ const productDialog = document.querySelector(".product-dialog");
 const quoteItems = new Map();
 let selectedProductId = null;
 let outsideListenerActive = false;
+let detailScrollY = 0;
 
 function isQuoteOpen() {
   return document.body.classList.contains("quote-open");
@@ -427,6 +431,25 @@ function isMenuOpen() {
 
 function isDetailOpen() {
   return productModal.classList.contains("open");
+}
+
+function lockPageBehindModal() {
+  detailScrollY = window.scrollY || document.documentElement.scrollTop || 0;
+  document.body.style.position = "fixed";
+  document.body.style.top = `-${detailScrollY}px`;
+  document.body.style.left = "0";
+  document.body.style.right = "0";
+  document.body.style.width = "100%";
+}
+
+function unlockPageBehindModal() {
+  const restoreY = detailScrollY;
+  document.body.style.position = "";
+  document.body.style.top = "";
+  document.body.style.left = "";
+  document.body.style.right = "";
+  document.body.style.width = "";
+  window.scrollTo(0, restoreY);
 }
 
 function syncOutsideListener() {
@@ -604,14 +627,17 @@ function openProductDetail(id) {
   productModal.classList.add("open");
   productModal.setAttribute("aria-hidden", "false");
   document.body.classList.add("detail-open");
+  lockPageBehindModal();
   modalClose.focus();
   syncOutsideListener();
 }
 
 function closeProductDetail(sync = true) {
+  const wasOpen = isDetailOpen();
   productModal.classList.remove("open");
   productModal.setAttribute("aria-hidden", "true");
   document.body.classList.remove("detail-open");
+  if (wasOpen) unlockPageBehindModal();
   selectedProductId = null;
   if (sync) syncOutsideListener();
 }
